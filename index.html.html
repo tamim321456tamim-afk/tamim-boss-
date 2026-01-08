@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamim's AI Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Liquid Background Effect -->
+    <div class="liquid-background"></div>
+    
+    <!-- Mouse Effects Container -->
+    <div class="mouse-effects"></div>
+    
+    <!-- Water Droplets -->
+    <div class="water-droplets"></div>
+    
+    <!-- Main Container -->
+    <div class="glass-container">
+        <!-- Header with Fire Text -->
+        <header class="glass-header">
+            <div class="fire-container">
+                <h1 class="fire-text" id="fireText">Tamim's AI</h1>
+                <div class="fire-subtitle">Video Metadata Studio</div>
+            </div>
+            <div class="logo-background">
+                <div class="twt-logo">TWT</div>
+            </div>
+        </header>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Section -->
+            <section class="glass-section input-section">
+                <h2 class="section-title"><i class="fas fa-video"></i> Generate Viral Video Metadata</h2>
+                
+                <div class="input-group">
+                    <label for="videoTopic"><i class="fas fa-lightbulb"></i> Video Topic</label>
+                    <div class="glass-input">
+                        <input type="text" id="videoTopic" placeholder="Enter your video topic or keyword...">
+                        <i class="fas fa-keyboard input-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label for="platform"><i class="fas fa-globe"></i> Platform</label>
+                    <div class="platform-selector">
+                        <button class="platform-btn active" data-platform="youtube">
+                            <i class="fab fa-youtube"></i> YouTube
+                        </button>
+                        <button class="platform-btn" data-platform="facebook">
+                            <i class="fab fa-facebook"></i> Facebook
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- 3D Generate Button -->
+                <div class="button-container">
+                    <button class="btn-3d generate-btn" id="generateBtn">
+                        <span class="btn-text">
+                            <i class="fas fa-bolt"></i> Generate Metadata
+                        </span>
+                        <span class="btn-shine"></span>
+                    </button>
+                </div>
+            </section>
+            
+            <!-- Loading Indicator -->
+            <div class="loading-container hidden" id="loadingIndicator">
+                <div class="liquid-loader">
+                    <div class="loader-drop"></div>
+                    <div class="loader-drop"></div>
+                    <div class="loader-drop"></div>
+                </div>
+                <p class="loading-text">Generating viral content...</p>
+            </div>
+            
+            <!-- Results Section -->
+            <section class="results-section hidden" id="resultsSection">
+                <h2 class="section-title"><i class="fas fa-chart-line"></i> Generated Content</h2>
+                
+                <!-- Titles -->
+                <div class="glass-card">
+                    <h3 class="card-title"><i class="fas fa-heading"></i> Trending Titles</h3>
+                    <div class="titles-container">
+                        <div class="title-item glass-tag">THIS Changes EVERYTHING! (You Need To See This)</div>
+                        <div class="title-item glass-tag">The Secret They Don't Want You To Know</div>
+                        <div class="title-item glass-tag">Going VIRAL Overnight With This Method</div>
+                        <div class="title-item glass-tag">Why Everyone Is Talking About This Right Now</div>
+                    </div>
+                </div>
+                
+                <!-- Description -->
+                <div class="glass-card">
+                    <h3 class="card-title"><i class="fas fa-align-left"></i> Optimized Description</h3>
+                    <div class="description-content">
+                        <p>In this video, I'm revealing the exact method that's currently going viral across social media platforms. This technique has been used by top creators to gain millions of views in just days. Stay until the end to learn the complete step-by-step process and how you can implement it today!</p>
+                        <p>🔥 Don't forget to LIKE and SUBSCRIBE for more viral content strategies!</p>
+                    </div>
+                </div>
+                
+                <!-- Tags & Hashtags -->
+                <div class="row-cards">
+                    <div class="glass-card">
+                        <h3 class="card-title"><i class="fas fa-tags"></i> SEO Tags</h3>
+                        <div class="tags-container">
+                            <span class="glass-tag">viral</span>
+                            <span class="glass-tag">trending</span>
+                            <span class="glass-tag">youtube</span>
+                            <span class="glass-tag">algorithm</span>
+                            <span class="glass-tag">2024</span>
+                            <span class="glass-tag">secret</span>
+                            <span class="glass-tag">method</span>
+                            <span class="glass-tag">exposed</span>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card">
+                        <h3 class="card-title"><i class="fas fa-hashtag"></i> Hashtags</h3>
+                        <div class="tags-container">
+                            <span class="glass-tag">#ViralVideo</span>
+                            <span class="glass-tag">#Trending</span>
+                            <span class="glass-tag">#YouTubeTips</span>
+                            <span class="glass-tag">#ContentCreation</span>
+                            <span class="glass-tag">#Algorithm</span>
+                            <span class="glass-tag">#SocialMedia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Thumbnail Text -->
+                <div class="glass-card">
+                    <h3 class="card-title"><i class="fas fa-image"></i> Thumbnail Text Suggestions</h3>
+                    <div class="thumbnail-container">
+                        <div class="thumbnail-text">SHOCKING!</div>
+                        <div class="thumbnail-text">FREE!</div>
+                        <div class="thumbnail-text">YOU WON'T BELIEVE</div>
+                        <div class="thumbnail-text">INSTANT VIRAL</div>
+                    </div>
+                </div>
+                
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button class="btn-3d action-btn copy-btn">
+                        <i class="fas fa-copy"></i> Copy All
+                    </button>
+                    <button class="btn-3d action-btn regenerate-btn">
+                        <i class="fas fa-redo"></i> Regenerate
+                    </button>
+                    <button class="btn-3d action-btn export-btn">
+                        <i class="fas fa-download"></i> Export
+                    </button>
+                </div>
+            </section>
+            
+            <!-- Features Section -->
+            <section class="features-section">
+                <h2 class="section-title"><i class="fas fa-star"></i> Why Choose Our AI Studio?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3>Trending Analysis</h3>
+                        <p>Real-time trending topics analysis for maximum reach</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Lightning Fast</h3>
+                        <p>Generate optimized content in seconds with AI</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Platform Optimized</h3>
+                        <p>Tailored content for YouTube, Facebook, and more</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="glass-footer">
+            <p>© 2024 Tamim's AI Studio | Generate viral video metadata for maximum engagement</p>
+            <div class="footer-links">
+                <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+                <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                <a href="#"><i class="fas fa-share-alt"></i> Share</a>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
